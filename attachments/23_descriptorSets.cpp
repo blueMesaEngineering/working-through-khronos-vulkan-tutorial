@@ -627,14 +627,7 @@ class HelloTriangleApplication
 //                  vk::raii::Device
 //                  vk::raii::Queue
 //  Called by:      initVulkan
-//  Description:    Since a logical device can be different from a physical device (a 
-//                      logical device can be comprised of multiple physical devices,
-//                      if I am not mistaken), the API can be used to interface with
-//                      multiple physical devices, so all these system devices should be 
-//                      checked to see if they are compatible with the API, especially 
-//                      with support for creating a surface object. So createLogicalDevice
-//                      checks the physical devices available and creates a logical device
-//                      (device) and a queue (queue).
+//  Description:    
 // 
 //******************************************************************************************
 
